@@ -51,7 +51,7 @@ Resolve sozinho em ~horas, **ou** rode no PC (IP residencial, sem bloqueio).
 
 ## 4. Rodar o scan dos 20 sets — no PC (recomendado: 4 fontes)
 ```powershell
-cd C:\Users\mathe\integrated-scanner
+cd C:\Users\mathe\tcg\integrated-scanner
 git pull origin main          # pega os 3 fixes (#68, #14, #19)
 .venv\Scripts\python.exe run_integrated.py `
   --sets PRE,SSP,JTG,SCR,TWM,SFA,PAF,MEW,DRI,TEF,PAR,OBF,PAL,LOR,SIT,CRZ,ASR,ASH,PFO,CHR `

@@ -83,7 +83,7 @@ São PRs **draft** — marque "Ready for review" e mergeie quando aprovar.
 
 **Busca geral num comando só (as 4 fontes, é onde COMC+Liga funcionam):**
 ```powershell
-cd C:\Users\mathe\integrated-scanner
+cd C:\Users\mathe\tcg\integrated-scanner
 .venv\Scripts\python.exe run_integrated.py --profile quick
 ```
 - Entrega = **tabela markdown no chat/terminal**. `outputs/*.md|*.xlsx` é só apoio.
@@ -94,10 +94,10 @@ cd C:\Users\mathe\integrated-scanner
 **Rodar uma fonte isolada (quando quiser):**
 ```powershell
 # MYP
-cd C:\Users\mathe\myp-arbitrage-scanner
+cd C:\Users\mathe\tcg\myp-arbitrage-scanner
 python myp_arbitrage_scanner.py --editions "Ascended Heroes" --threshold 30 --min-price 50 -o results\out.xlsx
 # CardTrader (threshold é FRAÇÃO: 0.30 = 30%)
-cd C:\Users\mathe\card-trader-scanner
+cd C:\Users\mathe\tcg\card-trader-scanner
 .venv\Scripts\python.exe cardtrader_scanner.py --sets pre ssp jtg --threshold 0.30 --validate-top 30 --output outputs\out.xlsx
 # COMC (headful) e Liga (headful) — ver CLAUDE.md de cada repo
 ```

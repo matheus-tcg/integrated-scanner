@@ -8,7 +8,7 @@ store. Junto com a varredura coordenada por set, fecha a integração completa
 entre os 4 scanners.
 
 Subir o servidor:
-    cd C:\\Users\\mathe\\integrated-scanner
+    cd C:\\Users\\mathe\\tcg\\integrated-scanner
     .venv\\Scripts\\python.exe -m uvicorn api:app --host 127.0.0.1 --port 8077
 Depois abra http://127.0.0.1:8077/docs (Swagger UI interativo, auto-gerado).
 
